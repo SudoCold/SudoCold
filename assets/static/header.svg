@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SudoCold</title>
+  <desc id="desc">Learning deeply. Building useful things. A midnight blue banner with an icy geometric code symbol.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="960" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D15"/></linearGradient>
+    <linearGradient id="ice" x1="640" y1="60" x2="860" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#A7E8FF"/><stop offset="1" stop-color="#67ACF5"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#23354A" stroke-opacity=".35"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="339" rx="22" fill="url(#surface)" stroke="#26374B"/>
+  <path d="M500 1H938Q959 1 959 22V318Q959 339 938 339H500Z" fill="url(#grid)"/>
+  <path d="M48 1H168" stroke="#8BDEFF" stroke-width="2"/>
+  <circle cx="54" cy="51" r="4" fill="#9DE7CF"/>
+  <text x="70" y="56" fill="#A8BBCF" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.3">MANUEL / DEVELOPER</text>
+  <text x="47" y="153" fill="#F0F6FF" font-family="'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-4">SudoCold<tspan fill="#8BDEFF">.</tspan></text>
+  <text x="51" y="207" fill="#BDCDDF" font-family="'Segoe UI', Arial, sans-serif" font-size="27">Learning deeply.</text>
+  <text x="51" y="243" fill="#BDCDDF" font-family="'Segoe UI', Arial, sans-serif" font-size="27">Building useful things.</text>
+  <path d="M51 286H83" stroke="#8BDEFF" stroke-width="2"/>
+  <text x="96" y="291" fill="#A5B8CD" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1.7">C++ / C# / PYTHON</text>
+  <g stroke="#29435D">
+    <path d="M749 41L878 115V264L749 338L620 264V115Z"/>
+    <path d="M749 70L853 130V249L749 309L645 249V130Z"/>
+    <path d="M749 41V70M878 115L853 130M878 264L853 249M620 115L645 130M620 264L645 249"/>
+  </g>
+  <path d="M749 91L835 141V240L749 290L663 240V141Z" fill="#101E2E" stroke="url(#ice)" stroke-width="1.5"/>
+  <path d="M749 91V120L810 155V225L749 260V290M663 141L689 156M809 225L835 240" stroke="#365D7E"/>
+  <g class="code-mark" stroke="url(#ice)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M719 170L698 191L719 212M779 170L800 191L779 212M761 160L738 222"/>
+  </g>
+  <circle cx="749" cy="91" r="4" fill="#A9E7FF"/>
+  <circle cx="835" cy="240" r="4" fill="#9DE7CF"/>
+  <circle cx="620" cy="115" r="3" fill="#6489AB"/>
+  <path d="M569 74H601M585 58V90M885 295H901M893 287V303" stroke="#3A5774"/>
+  <path class="orbit" d="M749 41L878 115V264L749 338L620 264V115Z" pathLength="100" fill="none" stroke="#8BDEFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 92" opacity="0"/>
+</svg>

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="SudoCold — learning deeply, building useful things." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/header.svg?v=3" />
+    <img src="./assets/header.svg?v=3" width="100%" alt="SudoCold — learning deeply, building useful things." />
+  </picture>
 </p>
 
 <p align="center">
@@ -18,28 +21,40 @@ I like taking an idea apart, figuring out how it works, and turning it into some
 ## Selected builds
 
 <a href="https://github.com/SudoCold/PhoneReaderAPK">
-  <img src="./assets/project-origin.svg" width="100%" alt="Origin Reader — Android reading app" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-origin.svg?v=3" />
+    <img src="./assets/project-origin.svg?v=3" width="100%" alt="Origin Reader — Android reading app" />
+  </picture>
 </a>
 
 A quieter way to read: a few words at a time, with complete images, code blocks, and equations. Built for Android and offline reading.
 
 <a href="https://github.com/SudoCold/CodeExplainer">
-  <img src="./assets/project-code.svg" width="100%" alt="CodeExplainer — understand your code, one selection at a time" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-code.svg?v=3" />
+    <img src="./assets/project-code.svg?v=3" width="100%" alt="CodeExplainer — understand your code, one selection at a time" />
+  </picture>
 </a>
 
 Understand your code, one selection at a time.
 
 <a href="https://github.com/SudoCold/ai-terms">
-  <img src="./assets/project-ai.svg" width="100%" alt="AI Terms — an offline Windows glossary" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-ai.svg?v=3" />
+    <img src="./assets/project-ai.svg?v=3" width="100%" alt="AI Terms — an offline Windows glossary" />
+  </picture>
 </a>
 
 An offline Windows glossary covering 200 terms across AI, machine learning, deep learning, and LLMs.
 
-<a href="https://github.com/SudoCold/differential-calculus">
-  <img src="./assets/project-calculus.svg" width="100%" alt="Differential Calculus — practice, graphs, and worked solutions" />
+<a href="https://github.com/SudoCold/terms">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-terms.svg?v=3" />
+    <img src="./assets/project-terms.svg?v=3" width="100%" alt="Terms — an offline Windows glossary for finance, business, and MBA terminology" />
+  </picture>
 </a>
 
-180 practice problems, a derivative rulebook, graphs, and written solutions that walk through each step.
+An offline Windows glossary for finance, business, and MBA terminology.
 
 [Explore all repositories →](https://github.com/SudoCold?tab=repositories)
 
@@ -48,26 +63,56 @@ An offline Windows glossary covering 200 terms across AI, machine learning, deep
 **Languages**
 
 <p>
-  <img src="./assets/stack/cpp.svg" height="34" alt="C++" />
-  <img src="./assets/stack/csharp.svg" height="34" alt="C#" />
-  <img src="./assets/stack/python.svg" height="34" alt="Python" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/cpp.svg?v=3" />
+    <img src="./assets/stack/cpp.svg?v=3" height="34" alt="C++" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/csharp.svg?v=3" />
+    <img src="./assets/stack/csharp.svg?v=3" height="34" alt="C#" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/python.svg?v=3" />
+    <img src="./assets/stack/python.svg?v=3" height="34" alt="Python" />
+  </picture>
 </p>
 
 **Backend &amp; data**
 
 <p>
-  <img src="./assets/stack/dotnet.svg" height="34" alt=".NET" />
-  <img src="./assets/stack/flask.svg" height="34" alt="Flask" />
-  <img src="./assets/stack/postgres.svg" height="34" alt="PostgreSQL" />
-  <img src="./assets/stack/mysql.svg" height="34" alt="MySQL" />
-  <img src="./assets/stack/firebase.svg" height="34" alt="Firebase" />
-  <img src="./assets/stack/supabase.svg" height="34" alt="Supabase" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/dotnet.svg?v=3" />
+    <img src="./assets/stack/dotnet.svg?v=3" height="34" alt=".NET" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/flask.svg?v=3" />
+    <img src="./assets/stack/flask.svg?v=3" height="34" alt="Flask" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/postgres.svg?v=3" />
+    <img src="./assets/stack/postgres.svg?v=3" height="34" alt="PostgreSQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/mysql.svg?v=3" />
+    <img src="./assets/stack/mysql.svg?v=3" height="34" alt="MySQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/firebase.svg?v=3" />
+    <img src="./assets/stack/firebase.svg?v=3" height="34" alt="Firebase" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/supabase.svg?v=3" />
+    <img src="./assets/stack/supabase.svg?v=3" height="34" alt="Supabase" />
+  </picture>
 </p>
 
 **Deployment**
 
 <p>
-  <img src="./assets/stack/vercel.svg" height="34" alt="Vercel" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/vercel.svg?v=3" />
+    <img src="./assets/stack/vercel.svg?v=3" height="34" alt="Vercel" />
+  </picture>
 </p>
 
 ## Find me elsewhere
@@ -75,5 +120,8 @@ An offline Windows glossary covering 200 terms across AI, machine learning, deep
 [LinkedIn](https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/kasr.kin.2025/) &nbsp; · &nbsp; [GitHub activity](https://github.com/SudoCold?tab=overview)
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/footer.svg?v=3" />
+    <img src="./assets/footer.svg?v=3" width="100%" alt="Stay curious. Keep building." />
+  </picture>
 </p>

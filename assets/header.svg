@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">SudoCold</title>
+  <style>
+    @keyframes trace { to { stroke-dashoffset: -100; } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+      .orbit { opacity: .85; animation: trace 12s linear infinite; }
+      .code-mark { animation: float 6s ease-in-out infinite; }
+  </style>
   <desc id="desc">Learning deeply. Building useful things. A midnight blue banner with an icy geometric code symbol.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="960" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D15"/></linearGradient>
@@ -23,11 +30,12 @@
   </g>
   <path d="M749 91L835 141V240L749 290L663 240V141Z" fill="#101E2E" stroke="url(#ice)" stroke-width="1.5"/>
   <path d="M749 91V120L810 155V225L749 260V290M663 141L689 156M809 225L835 240" stroke="#365D7E"/>
-  <g stroke="url(#ice)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <g class="code-mark" stroke="url(#ice)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M719 170L698 191L719 212M779 170L800 191L779 212M761 160L738 222"/>
   </g>
   <circle cx="749" cy="91" r="4" fill="#A9E7FF"/>
   <circle cx="835" cy="240" r="4" fill="#9DE7CF"/>
   <circle cx="620" cy="115" r="3" fill="#6489AB"/>
   <path d="M569 74H601M585 58V90M885 295H901M893 287V303" stroke="#3A5774"/>
+  <path class="orbit" d="M749 41L878 115V264L749 338L620 264V115Z" pathLength="100" fill="none" stroke="#8BDEFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 92" opacity="0"/>
 </svg>
