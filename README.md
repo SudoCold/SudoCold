@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://manuel-delos-santos-portfolio.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
   <a href="#selected-builds">Selected builds</a> &nbsp; / &nbsp;
   <a href="#toolbox">Toolbox</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/">LinkedIn</a> &nbsp; / &nbsp;
@@ -117,7 +118,7 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 ## Find me elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/kasr.kin.2025/) &nbsp; · &nbsp; [GitHub activity](https://github.com/SudoCold?tab=overview)
+[Portfolio](https://manuel-delos-santos-portfolio.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/kasr.kin.2025/) &nbsp; · &nbsp; [GitHub activity](https://github.com/SudoCold?tab=overview)
 
 <p align="center">
   <picture>
