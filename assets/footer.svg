@@ -3,11 +3,11 @@
   <style>
     @keyframes current { to { stroke-dashoffset: -100; } }
 
-      .current { opacity: .9; animation: current 7s linear infinite; }
+      .current { opacity: 1; animation: current 3s linear infinite; }
   </style>
   <rect x=".5" y=".5" width="959" height="103" rx="16" fill="#0C1420" stroke="#26374B"/>
   <path d="M36 52H180M780 52H924" stroke="#29435D"/>
   <circle cx="180" cy="52" r="3" fill="#8BDEFF"/><circle cx="780" cy="52" r="3" fill="#9DE7CF"/>
   <text x="480" y="61" text-anchor="middle" fill="#BFD3E9" font-family="Consolas, 'Courier New', monospace" font-size="24">Stay curious. Keep building.</text>
-  <path class="current" d="M36 52H180M924 52H780" pathLength="100" stroke="#8BDEFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 38" opacity="0"/>
+  <path class="current" d="M36 52H180M924 52H780" pathLength="100" stroke="#8BDEFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="20 30" opacity="0"/>
 </svg>

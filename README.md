@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/header.svg?v=3" />
-    <img src="./assets/header.svg?v=3" width="100%" alt="SudoCold — learning deeply, building useful things." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/header.svg?v=4" />
+    <img src="./assets/header.svg?v=4" width="100%" alt="SudoCold — learning deeply, building useful things." />
   </picture>
 </p>
 
@@ -22,8 +22,8 @@ I like taking an idea apart, figuring out how it works, and turning it into some
 
 <a href="https://github.com/SudoCold/PhoneReaderAPK">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-origin.svg?v=3" />
-    <img src="./assets/project-origin.svg?v=3" width="100%" alt="Origin Reader — Android reading app" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-origin.svg?v=4" />
+    <img src="./assets/project-origin.svg?v=4" width="100%" alt="Origin Reader — Android reading app" />
   </picture>
 </a>
 
@@ -31,8 +31,8 @@ A quieter way to read: a few words at a time, with complete images, code blocks,
 
 <a href="https://github.com/SudoCold/CodeExplainer">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-code.svg?v=3" />
-    <img src="./assets/project-code.svg?v=3" width="100%" alt="CodeExplainer — understand your code, one selection at a time" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-code.svg?v=4" />
+    <img src="./assets/project-code.svg?v=4" width="100%" alt="CodeExplainer — understand your code, one selection at a time" />
   </picture>
 </a>
 
@@ -40,8 +40,8 @@ Understand your code, one selection at a time.
 
 <a href="https://github.com/SudoCold/ai-terms">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-ai.svg?v=3" />
-    <img src="./assets/project-ai.svg?v=3" width="100%" alt="AI Terms — an offline Windows glossary" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-ai.svg?v=4" />
+    <img src="./assets/project-ai.svg?v=4" width="100%" alt="AI Terms — an offline Windows glossary" />
   </picture>
 </a>
 
@@ -49,8 +49,8 @@ An offline Windows glossary covering 200 terms across AI, machine learning, deep
 
 <a href="https://github.com/SudoCold/terms">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-terms.svg?v=3" />
-    <img src="./assets/project-terms.svg?v=3" width="100%" alt="Terms — an offline Windows glossary for finance, business, and MBA terminology" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/project-terms.svg?v=4" />
+    <img src="./assets/project-terms.svg?v=4" width="100%" alt="Terms — an offline Windows glossary for finance, business, and MBA terminology" />
   </picture>
 </a>
 
@@ -64,16 +64,16 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/cpp.svg?v=3" />
-    <img src="./assets/stack/cpp.svg?v=3" height="34" alt="C++" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/cpp.svg?v=4" />
+    <img src="./assets/stack/cpp.svg?v=4" height="34" alt="C++" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/csharp.svg?v=3" />
-    <img src="./assets/stack/csharp.svg?v=3" height="34" alt="C#" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/csharp.svg?v=4" />
+    <img src="./assets/stack/csharp.svg?v=4" height="34" alt="C#" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/python.svg?v=3" />
-    <img src="./assets/stack/python.svg?v=3" height="34" alt="Python" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/python.svg?v=4" />
+    <img src="./assets/stack/python.svg?v=4" height="34" alt="Python" />
   </picture>
 </p>
 
@@ -81,28 +81,28 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/dotnet.svg?v=3" />
-    <img src="./assets/stack/dotnet.svg?v=3" height="34" alt=".NET" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/dotnet.svg?v=4" />
+    <img src="./assets/stack/dotnet.svg?v=4" height="34" alt=".NET" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/flask.svg?v=3" />
-    <img src="./assets/stack/flask.svg?v=3" height="34" alt="Flask" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/flask.svg?v=4" />
+    <img src="./assets/stack/flask.svg?v=4" height="34" alt="Flask" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/postgres.svg?v=3" />
-    <img src="./assets/stack/postgres.svg?v=3" height="34" alt="PostgreSQL" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/postgres.svg?v=4" />
+    <img src="./assets/stack/postgres.svg?v=4" height="34" alt="PostgreSQL" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/mysql.svg?v=3" />
-    <img src="./assets/stack/mysql.svg?v=3" height="34" alt="MySQL" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/mysql.svg?v=4" />
+    <img src="./assets/stack/mysql.svg?v=4" height="34" alt="MySQL" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/firebase.svg?v=3" />
-    <img src="./assets/stack/firebase.svg?v=3" height="34" alt="Firebase" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/firebase.svg?v=4" />
+    <img src="./assets/stack/firebase.svg?v=4" height="34" alt="Firebase" />
   </picture>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/supabase.svg?v=3" />
-    <img src="./assets/stack/supabase.svg?v=3" height="34" alt="Supabase" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/supabase.svg?v=4" />
+    <img src="./assets/stack/supabase.svg?v=4" height="34" alt="Supabase" />
   </picture>
 </p>
 
@@ -110,8 +110,8 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/vercel.svg?v=3" />
-    <img src="./assets/stack/vercel.svg?v=3" height="34" alt="Vercel" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/vercel.svg?v=4" />
+    <img src="./assets/stack/vercel.svg?v=4" height="34" alt="Vercel" />
   </picture>
 </p>
 
@@ -121,7 +121,7 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/footer.svg?v=3" />
-    <img src="./assets/footer.svg?v=3" width="100%" alt="Stay curious. Keep building." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/footer.svg?v=4" />
+    <img src="./assets/footer.svg?v=4" width="100%" alt="Stay curious. Keep building." />
   </picture>
 </p>

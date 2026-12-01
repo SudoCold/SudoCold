@@ -2,10 +2,10 @@
   <title id="title">SudoCold</title>
   <style>
     @keyframes trace { to { stroke-dashoffset: -100; } }
-    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
 
-      .orbit { opacity: .85; animation: trace 12s linear infinite; }
-      .code-mark { animation: float 6s ease-in-out infinite; }
+      .orbit { opacity: 1; animation: trace 6s linear infinite; }
+      .code-mark { animation: float 4s ease-in-out infinite; }
   </style>
   <desc id="desc">Learning deeply. Building useful things. A midnight blue banner with an icy geometric code symbol.</desc>
   <defs>
@@ -37,5 +37,10 @@
   <circle cx="835" cy="240" r="4" fill="#9DE7CF"/>
   <circle cx="620" cy="115" r="3" fill="#6489AB"/>
   <path d="M569 74H601M585 58V90M885 295H901M893 287V303" stroke="#3A5774"/>
-  <path class="orbit" d="M749 41L878 115V264L749 338L620 264V115Z" pathLength="100" fill="none" stroke="#8BDEFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 92" opacity="0"/>
+  <path class="orbit" d="M749 41L878 115V264L749 338L620 264V115Z" pathLength="100" fill="none" stroke="#8BDEFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="16 84" opacity="0"/>
+  <g>
+    <circle r="10" fill="#9DE7CF" opacity=".16"/>
+    <circle r="4.5" fill="#BFFFE9"/>
+    <animateMotion dur="6s" repeatCount="indefinite" path="M749 70L853 130V249L749 309L645 249V130Z"/>
+  </g>
 </svg>
