@@ -1,16 +1,79 @@
-<img width="1200" height="680" alt="sudocold-cpp" src="https://github.com/user-attachments/assets/fe0f7b5e-1812-47f8-94a8-0d2ee0896f29" />
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="SudoCold — learning deeply, building useful things." />
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/kasr.kin.2025/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/) 
+<p align="center">
+  <a href="#selected-builds">Selected builds</a> &nbsp; / &nbsp;
+  <a href="#toolbox">Toolbox</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://www.facebook.com/kasr.kin.2025/">Facebook</a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-# 📊 GitHub Stats:
+## Hey, I'm Manuel.
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SudoCold&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build tools for **reading, learning, and understanding code**. Around here, you'll find Android readers, Windows apps, and experiments with backend development.
 
----
+I like taking an idea apart, figuring out how it works, and turning it into something useful.
 
-![](https://komarev.com/ghpvc/?username=your-github-username)
+## Selected builds
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://github.com/SudoCold/PhoneReaderAPK">
+  <img src="./assets/project-origin.svg" width="100%" alt="Origin Reader — Android reading app" />
+</a>
+
+A quieter way to read: a few words at a time, with complete images, code blocks, and equations. Built for Android and offline reading.
+
+<a href="https://github.com/SudoCold/CodeExplainer">
+  <img src="./assets/project-code.svg" width="100%" alt="CodeExplainer — understand your code, one selection at a time" />
+</a>
+
+Understand your code, one selection at a time.
+
+<a href="https://github.com/SudoCold/ai-terms">
+  <img src="./assets/project-ai.svg" width="100%" alt="AI Terms — an offline Windows glossary" />
+</a>
+
+An offline Windows glossary covering 200 terms across AI, machine learning, deep learning, and LLMs.
+
+<a href="https://github.com/SudoCold/differential-calculus">
+  <img src="./assets/project-calculus.svg" width="100%" alt="Differential Calculus — practice, graphs, and worked solutions" />
+</a>
+
+180 practice problems, a derivative rulebook, graphs, and written solutions that walk through each step.
+
+[Explore all repositories →](https://github.com/SudoCold?tab=repositories)
+
+## Toolbox
+
+**Languages**
+
+<p>
+  <img src="./assets/stack/cpp.svg" height="34" alt="C++" />
+  <img src="./assets/stack/csharp.svg" height="34" alt="C#" />
+  <img src="./assets/stack/python.svg" height="34" alt="Python" />
+</p>
+
+**Backend &amp; data**
+
+<p>
+  <img src="./assets/stack/dotnet.svg" height="34" alt=".NET" />
+  <img src="./assets/stack/flask.svg" height="34" alt="Flask" />
+  <img src="./assets/stack/postgres.svg" height="34" alt="PostgreSQL" />
+  <img src="./assets/stack/mysql.svg" height="34" alt="MySQL" />
+  <img src="./assets/stack/firebase.svg" height="34" alt="Firebase" />
+  <img src="./assets/stack/supabase.svg" height="34" alt="Supabase" />
+</p>
+
+**Deployment**
+
+<p>
+  <img src="./assets/stack/vercel.svg" height="34" alt="Vercel" />
+</p>
+
+## Find me elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/kasr.kin.2025/) &nbsp; · &nbsp; [GitHub activity](https://github.com/SudoCold?tab=overview)
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building." />
+</p>
