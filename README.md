@@ -63,20 +63,19 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 **Languages**
 
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/cpp.svg?v=4" />
-    <img src="https://raw.githubusercontent.com/SudoCold/SudoCold/b1b0b078c4faed81258491ad414883a5fc6b6627/assets/stack/cpp.svg" height="34" alt="C++" />
-  </picture>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/csharp.svg?v=4" />
-    <img src="https://raw.githubusercontent.com/SudoCold/SudoCold/b1b0b078c4faed81258491ad414883a5fc6b6627/assets/stack/csharp.svg" height="34" alt="C#" />
-  </picture>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/stack/python.svg?v=4" />
-    <img src="https://raw.githubusercontent.com/SudoCold/SudoCold/b1b0b078c4faed81258491ad414883a5fc6b6627/assets/stack/python.svg" height="34" alt="Python" />
-  </picture>
-</p>
+<!-- languages:start -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg" />
+  <img src="./assets/languages.svg" width="100%" alt="Languages used across my public repositories, with repository counts. Full list below." />
+</picture>
+
+<details>
+<summary>All languages and repository counts</summary>
+
+HTML (13), JavaScript (12), CSS (10), C# (7), PowerShell (4), Python (4), TypeScript (4), Java (2), C++ (1)
+
+</details>
+<!-- languages:end -->
 
 **Backend &amp; data**
 
