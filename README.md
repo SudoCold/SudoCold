@@ -66,13 +66,13 @@ An offline Windows glossary for finance, business, and MBA terminology.
 <!-- languages:start -->
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg" />
-  <img src="./assets/languages.svg" width="100%" alt="Languages used across my public repositories, with repository counts. Full list below." />
+  <img src="./assets/languages.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
 </picture>
 
 <details>
-<summary>All languages and repository counts</summary>
+<summary>All language percentages</summary>
 
-HTML (13), JavaScript (12), CSS (10), C# (7), PowerShell (4), Python (4), TypeScript (4), Java (2), C++ (1)
+TypeScript: 35.2%, JavaScript: 21.9%, C#: 14.8%, CSS: 13.7%, HTML: 5.4%, Java: 4.5%, Python: 1.6%, C++: 1.6%, PowerShell: 1.4%
 
 </details>
 <!-- languages:end -->

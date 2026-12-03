@@ -1,48 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="477" viewBox="0 0 960 477" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Languages I build with</title>
-  <desc id="desc">HTML: 13 repositories; JavaScript: 12 repositories; CSS: 10 repositories; C#: 7 repositories; PowerShell: 4 repositories; Python: 4 repositories; TypeScript: 4 repositories; Java: 2 repositories; C++: 1 repository. Across public, non-fork repositories. Refreshed every six hours.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Most used languages</title>
+  <desc id="desc">TypeScript: 35.2%; JavaScript: 21.9%; C#: 14.8%; CSS: 13.7%; HTML: 5.4%; Java: 4.5%; Python: 1.6%; C++: 1.6%; PowerShell: 1.4%. Ranked by share of code bytes across public, non-fork repositories. Refreshed every six hours.</desc>
   <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D15"/></linearGradient></defs>
   <style>
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .label { fill: #F0F6FF; font-size: 23px; font-weight: 600; }
     .count { fill: #8BDEFF; font-size: 23px; font-family: Consolas, monospace; }
     .muted { fill: #BDCDDF; font-size: 18px; }
+    .axis { fill: #A8BBCF; font-size: 15px; }
   </style>
-  <rect x=".5" y=".5" width="959" height="476" rx="22" fill="url(#surface)" stroke="#26374B"/>
+  <rect x=".5" y=".5" width="959" height="679" rx="22" fill="url(#surface)" stroke="#26374B"/>
   <path d="M40 1h120" stroke="#8BDEFF" stroke-width="2"/>
-  <text x="40" y="53" fill="#F0F6FF" font-size="34" font-weight="700">Languages I build with<tspan fill="#8BDEFF">.</tspan></text>
-  <text x="40" y="87" class="muted">9 languages · 22 public repositories</text>
-  <text x="40" y="120" fill="#A8BBCF" font-size="14" letter-spacing="1.6">LANGUAGE</text>
-  <text x="456" y="120" fill="#A8BBCF" font-size="14" text-anchor="end" letter-spacing="1.6">REPOS</text>
-  <text x="504" y="120" fill="#A8BBCF" font-size="14" letter-spacing="1.6">LANGUAGE</text>
-  <text x="920" y="120" fill="#A8BBCF" font-size="14" text-anchor="end" letter-spacing="1.6">REPOS</text>
-  <text x="40" y="150" class="label"><tspan x="40" dy="0">HTML</tspan></text>
-  <text x="456" y="150" text-anchor="end" class="count">13</text>
-  <path d="M40 165h416" stroke="#26374B"/>
-  <text x="504" y="150" class="label"><tspan x="504" dy="0">JavaScript</tspan></text>
-  <text x="920" y="150" text-anchor="end" class="count">12</text>
-  <path d="M504 165h416" stroke="#26374B"/>
-  <text x="40" y="205" class="label"><tspan x="40" dy="0">CSS</tspan></text>
-  <text x="456" y="205" text-anchor="end" class="count">10</text>
-  <path d="M40 220h416" stroke="#26374B"/>
-  <text x="504" y="205" class="label"><tspan x="504" dy="0">C#</tspan></text>
-  <text x="920" y="205" text-anchor="end" class="count">7</text>
-  <path d="M504 220h416" stroke="#26374B"/>
-  <text x="40" y="260" class="label"><tspan x="40" dy="0">PowerShell</tspan></text>
-  <text x="456" y="260" text-anchor="end" class="count">4</text>
-  <path d="M40 275h416" stroke="#26374B"/>
-  <text x="504" y="260" class="label"><tspan x="504" dy="0">Python</tspan></text>
-  <text x="920" y="260" text-anchor="end" class="count">4</text>
-  <path d="M504 275h416" stroke="#26374B"/>
-  <text x="40" y="315" class="label"><tspan x="40" dy="0">TypeScript</tspan></text>
-  <text x="456" y="315" text-anchor="end" class="count">4</text>
-  <path d="M40 330h416" stroke="#26374B"/>
-  <text x="504" y="315" class="label"><tspan x="504" dy="0">Java</tspan></text>
-  <text x="920" y="315" text-anchor="end" class="count">2</text>
-  <path d="M504 330h416" stroke="#26374B"/>
-  <text x="40" y="370" class="label"><tspan x="40" dy="0">C++</tspan></text>
-  <text x="456" y="370" text-anchor="end" class="count">1</text>
-  <path d="M40 385h416" stroke="#26374B"/>
-  <circle cx="44" cy="439" r="4" fill="#9DE7CF"/>
-  <text x="58" y="445" class="muted">Auto-updated every 6 hours · Public, non-fork repositories</text>
+  <text x="40" y="53" fill="#F0F6FF" font-size="34" font-weight="700">Most used languages<tspan fill="#8BDEFF">.</tspan></text>
+  <text x="40" y="87" class="muted">Share of code by bytes · 22 public repositories</text>
+  <text x="245" y="122" class="axis" text-anchor="middle">0%</text>
+  <text x="387.5" y="122" class="axis" text-anchor="middle">25%</text>
+  <text x="530" y="122" class="axis" text-anchor="middle">50%</text>
+  <text x="672.5" y="122" class="axis" text-anchor="middle">75%</text>
+  <text x="815" y="122" class="axis" text-anchor="middle">100%</text>
+  <text x="40" y="160" class="label"><tspan x="40" dy="0">TypeScript</tspan></text>
+  <rect x="245" y="142" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="142" width="200.721" height="24" rx="4.000" fill="#58A6FF"/>
+  <text x="920" y="160" text-anchor="end" class="count">35.2%</text>
+  <text x="40" y="212" class="label"><tspan x="40" dy="0">JavaScript</tspan></text>
+  <rect x="245" y="194" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="194" width="124.896" height="24" rx="4.000" fill="#F1E05A"/>
+  <text x="920" y="212" text-anchor="end" class="count">21.9%</text>
+  <text x="40" y="264" class="label"><tspan x="40" dy="0">C#</tspan></text>
+  <rect x="245" y="246" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="246" width="84.408" height="24" rx="4.000" fill="#72D57C"/>
+  <text x="920" y="264" text-anchor="end" class="count">14.8%</text>
+  <text x="40" y="316" class="label"><tspan x="40" dy="0">CSS</tspan></text>
+  <rect x="245" y="298" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="298" width="77.889" height="24" rx="4.000" fill="#B397ED"/>
+  <text x="920" y="316" text-anchor="end" class="count">13.7%</text>
+  <text x="40" y="368" class="label"><tspan x="40" dy="0">HTML</tspan></text>
+  <rect x="245" y="350" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="350" width="30.708" height="24" rx="4.000" fill="#F29B7F"/>
+  <text x="920" y="368" text-anchor="end" class="count">5.4%</text>
+  <text x="40" y="420" class="label"><tspan x="40" dy="0">Java</tspan></text>
+  <rect x="245" y="402" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="402" width="25.517" height="24" rx="4.000" fill="#E6A16B"/>
+  <text x="920" y="420" text-anchor="end" class="count">4.5%</text>
+  <text x="40" y="472" class="label"><tspan x="40" dy="0">Python</tspan></text>
+  <rect x="245" y="454" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="454" width="9.109" height="24" rx="4.000" fill="#75B7E5"/>
+  <text x="920" y="472" text-anchor="end" class="count">1.6%</text>
+  <text x="40" y="524" class="label"><tspan x="40" dy="0">C++</tspan></text>
+  <rect x="245" y="506" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="506" width="8.941" height="24" rx="4.000" fill="#EF85B5"/>
+  <text x="920" y="524" text-anchor="end" class="count">1.6%</text>
+  <text x="40" y="576" class="label"><tspan x="40" dy="0">PowerShell</tspan></text>
+  <rect x="245" y="558" width="570" height="24" rx="4" fill="#1C2C3E"/>
+  <rect class="bar" x="245" y="558" width="7.811" height="24" rx="3.906" fill="#7FC6F3"/>
+  <text x="920" y="576" text-anchor="end" class="count">1.4%</text>
+  <circle cx="44" cy="642" r="4" fill="#9DE7CF"/>
+  <text x="58" y="648" class="muted">Auto-updated every 6 hours · Public, non-fork repositories</text>
 </svg>

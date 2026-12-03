@@ -42,12 +42,17 @@ export async function collectLanguages(owner, request = github) {
     const languages = await request(`/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/languages`);
     const detected = Object.entries(languages).filter(([, bytes]) => bytes > 0);
     if (detected.length) withLanguages++;
-    for (const [name] of detected) totals.set(name, (totals.get(name) ?? 0) + 1);
+    for (const [name, bytes] of detected) {
+      const total = totals.get(name) ?? { bytes: 0, repositories: 0 };
+      total.bytes += bytes;
+      total.repositories++;
+      totals.set(name, total);
+    }
   }
   return {
     repositories: withLanguages,
-    languages: [...totals].map(([name, repositories]) => ({ name, repositories }))
-      .sort((a, b) => b.repositories - a.repositories || a.name.localeCompare(b.name, 'en')),
+    languages: [...totals].map(([name, totals]) => ({ name, ...totals }))
+      .sort((a, b) => b.bytes - a.bytes || a.name.localeCompare(b.name, 'en')),
   };
 }
 
@@ -72,56 +77,63 @@ function wrapLabel(label, limit) {
   return lines;
 }
 
+const languageColors = {
+  JavaScript: '#F1E05A', TypeScript: '#58A6FF', HTML: '#F29B7F', CSS: '#B397ED',
+  'C#': '#72D57C', 'C++': '#EF85B5', Python: '#75B7E5', PowerShell: '#7FC6F3', Java: '#E6A16B',
+};
+const totalBytes = (data) => data.languages.reduce((sum, language) => sum + language.bytes, 0);
+const percentage = (bytes, total) => total ? bytes / total * 100 : 0;
+const percentLabel = (value) => value > 0 && value < 0.1 ? '<0.1%' : `${value.toFixed(1)}%`;
+
 export function renderCard(data, mobile = false) {
   const width = mobile ? 420 : 960;
   const padding = mobile ? 24 : 40;
-  const columns = mobile ? 1 : 2;
-  const gap = 48;
-  const columnWidth = (width - padding * 2 - gap * (columns - 1)) / columns;
-  const firstRow = mobile ? 155 : 150;
   const labelSize = mobile ? 19 : 23;
+  const barX = mobile ? padding : 245;
+  const barWidth = mobile ? width - padding * 2 : 570;
+  const total = totalBytes(data);
   const body = [];
-  let y = firstRow;
-  for (let index = 0; index < data.languages.length; index += columns) {
-    const row = data.languages.slice(index, index + columns);
-    const labels = row.map((item) => wrapLabel(item.name, mobile ? 23 : 22));
-    const rowHeight = Math.max(1, ...labels.map((lines) => lines.length)) * 27 + 28;
-    row.forEach((item, column) => {
-      const x = padding + column * (columnWidth + gap);
-      const text = labels[column].map((line, lineIndex) =>
-        `<tspan x="${x}" dy="${lineIndex ? 27 : 0}">${escapeXml(line)}</tspan>`).join('');
-      body.push(`<text x="${x}" y="${y}" class="label">${text}</text>`);
-      body.push(`<text x="${x + columnWidth}" y="${y}" text-anchor="end" class="count">${item.repositories}</text>`);
-      body.push(`<path d="M${x} ${y + rowHeight - 40}h${columnWidth}" stroke="#26374B"/>`);
-    });
-    y += rowHeight;
+  let y = mobile ? 145 : 160;
+  if (!mobile) {
+    for (const tick of [0, 25, 50, 75, 100]) {
+      body.push(`<text x="${barX + barWidth * tick / 100}" y="122" class="axis" text-anchor="middle">${tick}%</text>`);
+    }
+  }
+  for (const item of data.languages) {
+    const lines = wrapLabel(item.name, mobile ? 23 : 15);
+    const share = percentage(item.bytes, total);
+    const label = percentLabel(share);
+    const color = languageColors[item.name] ?? '#8BDEFF';
+    const text = lines.map((line, index) =>
+      `<tspan x="${padding}" dy="${index ? 27 : 0}">${escapeXml(line)}</tspan>`).join('');
+    const barY = mobile ? y + (lines.length - 1) * 27 + 14 : y - 18;
+    body.push(`<text x="${padding}" y="${y}" class="label">${text}</text>`);
+    body.push(`<rect x="${barX}" y="${barY}" width="${barWidth}" height="${mobile ? 12 : 24}" rx="${mobile ? 6 : 4}" fill="#1C2C3E"/>`);
+    body.push(`<rect class="bar" x="${barX}" y="${barY}" width="${(barWidth * share / 100).toFixed(3)}" height="${mobile ? 12 : 24}" rx="${Math.min(mobile ? 6 : 4, barWidth * share / 200).toFixed(3)}" fill="${color}"/>`);
+    body.push(`<text x="${width - padding}" y="${y}" text-anchor="end" class="count">${escapeXml(label)}</text>`);
+    y += (mobile ? 67 : 52) + (lines.length - 1) * 27;
   }
   if (!data.languages.length) {
     body.push(`<text x="${padding}" y="${y}" class="muted">No languages detected yet.</text>`);
     y += 55;
   }
   const height = y + (mobile ? 76 : 52);
-  const summary = data.languages.map((item) => `${item.name}: ${item.repositories} ${item.repositories === 1 ? 'repository' : 'repositories'}`).join('; ');
-  const headings = Array.from({ length: columns }, (_, column) => {
-    const x = padding + column * (columnWidth + gap);
-    return `<text x="${x}" y="${mobile ? 118 : 120}" fill="#A8BBCF" font-size="${mobile ? 13 : 14}" letter-spacing="1.6">LANGUAGE</text>
-  <text x="${x + columnWidth}" y="${mobile ? 118 : 120}" fill="#A8BBCF" font-size="${mobile ? 13 : 14}" text-anchor="end" letter-spacing="1.6">REPOS</text>`;
-  }).join('\n  ');
+  const summary = data.languages.map((item) => `${item.name}: ${percentLabel(percentage(item.bytes, total))}`).join('; ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Languages I build with</title>
-  <desc id="desc">${escapeXml(summary || 'No languages detected yet')}. Across public, non-fork repositories. Refreshed every six hours.</desc>
+  <title id="title">Most used languages</title>
+  <desc id="desc">${escapeXml(summary || 'No languages detected yet')}. Ranked by share of code bytes across public, non-fork repositories. Refreshed every six hours.</desc>
   <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D15"/></linearGradient></defs>
   <style>
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .label { fill: #F0F6FF; font-size: ${labelSize}px; font-weight: 600; }
     .count { fill: #8BDEFF; font-size: ${labelSize}px; font-family: Consolas, monospace; }
     .muted { fill: #BDCDDF; font-size: ${mobile ? 16 : 18}px; }
+    .axis { fill: #A8BBCF; font-size: 15px; }
   </style>
   <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="22" fill="url(#surface)" stroke="#26374B"/>
   <path d="M${padding} 1h120" stroke="#8BDEFF" stroke-width="2"/>
-  <text x="${padding}" y="${mobile ? 47 : 53}" fill="#F0F6FF" font-size="${mobile ? 26 : 34}" font-weight="700">Languages I build with<tspan fill="#8BDEFF">.</tspan></text>
-  <text x="${padding}" y="${mobile ? 77 : 87}" class="muted">${data.languages.length} languages · ${data.repositories} public repositories</text>
-  ${headings}
+  <text x="${padding}" y="${mobile ? 47 : 53}" fill="#F0F6FF" font-size="${mobile ? 26 : 34}" font-weight="700">Most used languages<tspan fill="#8BDEFF">.</tspan></text>
+  <text x="${padding}" y="${mobile ? 77 : 87}" class="muted">${mobile ? 'Share of code by bytes' : `Share of code by bytes · ${data.repositories} public repositories`}</text>
   ${body.join('\n  ')}
   <circle cx="${padding + 4}" cy="${y + 14}" r="4" fill="#9DE7CF"/>
   <text x="${padding + 18}" y="${y + 20}" class="muted">${mobile ? 'Auto-updated every 6 hours' : 'Auto-updated every 6 hours · Public, non-fork repositories'}</text>
@@ -133,15 +145,16 @@ export function updateReadme(readme, data) {
   const from = readme.indexOf(start);
   const to = readme.indexOf(end);
   if (from < 0 || to < from) throw new Error('README language markers are missing or out of order.');
-  const allLanguages = data.languages.map((item) => `${item.name} (${item.repositories})`).join(', ');
+  const total = totalBytes(data);
+  const allLanguages = data.languages.map((item) => `${item.name}: ${percentLabel(percentage(item.bytes, total)).replace('<', '&lt;')}`).join(', ');
   const section = `${start}
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg" />
-  <img src="./assets/languages.svg" width="100%" alt="Languages used across my public repositories, with repository counts. Full list below." />
+  <img src="./assets/languages.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
 </picture>
 
 <details>
-<summary>All languages and repository counts</summary>
+<summary>All language percentages</summary>
 
 ${allLanguages || 'No languages detected yet.'}
 
