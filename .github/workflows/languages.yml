@@ -35,7 +35,7 @@ jobs:
         run: node scripts/update-languages.mjs
       - name: Commit changed card
         run: |
-          git add assets/languages.svg assets/languages-mobile.svg README.md
+          git add assets/most-used-languages-graph.svg assets/most-used-languages-graph-mobile.svg README.md
           if git diff --cached --quiet; then
             echo "Language card is already up to date."
             exit 0

@@ -65,8 +65,8 @@ An offline Windows glossary for finance, business, and MBA terminology.
 
 <!-- languages:start -->
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg" />
-  <img src="./assets/languages.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
+  <source media="(max-width: 600px)" srcset="./assets/most-used-languages-graph-mobile.svg" />
+  <img src="./assets/most-used-languages-graph.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
 </picture>
 
 <details>

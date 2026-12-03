@@ -149,8 +149,8 @@ export function updateReadme(readme, data) {
   const allLanguages = data.languages.map((item) => `${item.name}: ${percentLabel(percentage(item.bytes, total)).replace('<', '&lt;')}`).join(', ');
   const section = `${start}
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg" />
-  <img src="./assets/languages.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
+  <source media="(max-width: 600px)" srcset="./assets/most-used-languages-graph-mobile.svg" />
+  <img src="./assets/most-used-languages-graph.svg" width="100%" alt="Most used languages: bar graph ranked by share of code bytes across my public repositories. Full percentages below." />
 </picture>
 
 <details>
@@ -168,8 +168,8 @@ async function main() {
   const data = await collectLanguages(owner);
   const readmePath = resolve(root, 'README.md');
   const readme = updateReadme(await readFile(readmePath, 'utf8'), data);
-  await writeFile(resolve(root, 'assets/languages.svg'), renderCard(data));
-  await writeFile(resolve(root, 'assets/languages-mobile.svg'), renderCard(data, true));
+  await writeFile(resolve(root, 'assets/most-used-languages-graph.svg'), renderCard(data));
+  await writeFile(resolve(root, 'assets/most-used-languages-graph-mobile.svg'), renderCard(data, true));
   await writeFile(readmePath, readme);
   console.log(`Updated ${data.languages.length} languages across ${data.repositories} public repositories.`);
 }
