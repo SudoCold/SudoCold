@@ -20,39 +20,39 @@
   <text x="815" y="122" class="axis" text-anchor="middle">100%</text>
   <text x="40" y="160" class="label"><tspan x="40" dy="0">TypeScript</tspan></text>
   <rect x="245" y="142" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="142" width="200.721" height="24" rx="4.000" fill="#58A6FF"/>
+  <rect class="bar" x="245" y="142" width="200.692" height="24" rx="4.000" fill="#58A6FF"/>
   <text x="920" y="160" text-anchor="end" class="count">35.2%</text>
   <text x="40" y="212" class="label"><tspan x="40" dy="0">JavaScript</tspan></text>
   <rect x="245" y="194" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="194" width="124.896" height="24" rx="4.000" fill="#F1E05A"/>
+  <rect class="bar" x="245" y="194" width="124.878" height="24" rx="4.000" fill="#F1E05A"/>
   <text x="920" y="212" text-anchor="end" class="count">21.9%</text>
   <text x="40" y="264" class="label"><tspan x="40" dy="0">C#</tspan></text>
   <rect x="245" y="246" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="246" width="84.408" height="24" rx="4.000" fill="#72D57C"/>
+  <rect class="bar" x="245" y="246" width="84.395" height="24" rx="4.000" fill="#72D57C"/>
   <text x="920" y="264" text-anchor="end" class="count">14.8%</text>
   <text x="40" y="316" class="label"><tspan x="40" dy="0">CSS</tspan></text>
   <rect x="245" y="298" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="298" width="77.889" height="24" rx="4.000" fill="#B397ED"/>
+  <rect class="bar" x="245" y="298" width="77.878" height="24" rx="4.000" fill="#B397ED"/>
   <text x="920" y="316" text-anchor="end" class="count">13.7%</text>
   <text x="40" y="368" class="label"><tspan x="40" dy="0">HTML</tspan></text>
   <rect x="245" y="350" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="350" width="30.708" height="24" rx="4.000" fill="#F29B7F"/>
+  <rect class="bar" x="245" y="350" width="30.703" height="24" rx="4.000" fill="#F29B7F"/>
   <text x="920" y="368" text-anchor="end" class="count">5.4%</text>
   <text x="40" y="420" class="label"><tspan x="40" dy="0">Java</tspan></text>
   <rect x="245" y="402" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="402" width="25.517" height="24" rx="4.000" fill="#E6A16B"/>
+  <rect class="bar" x="245" y="402" width="25.597" height="24" rx="4.000" fill="#E6A16B"/>
   <text x="920" y="420" text-anchor="end" class="count">4.5%</text>
   <text x="40" y="472" class="label"><tspan x="40" dy="0">Python</tspan></text>
   <rect x="245" y="454" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="454" width="9.109" height="24" rx="4.000" fill="#75B7E5"/>
+  <rect class="bar" x="245" y="454" width="9.108" height="24" rx="4.000" fill="#75B7E5"/>
   <text x="920" y="472" text-anchor="end" class="count">1.6%</text>
   <text x="40" y="524" class="label"><tspan x="40" dy="0">C++</tspan></text>
   <rect x="245" y="506" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="506" width="8.941" height="24" rx="4.000" fill="#EF85B5"/>
+  <rect class="bar" x="245" y="506" width="8.940" height="24" rx="4.000" fill="#EF85B5"/>
   <text x="920" y="524" text-anchor="end" class="count">1.6%</text>
   <text x="40" y="576" class="label"><tspan x="40" dy="0">PowerShell</tspan></text>
   <rect x="245" y="558" width="570" height="24" rx="4" fill="#1C2C3E"/>
-  <rect class="bar" x="245" y="558" width="7.811" height="24" rx="3.906" fill="#7FC6F3"/>
+  <rect class="bar" x="245" y="558" width="7.810" height="24" rx="3.905" fill="#7FC6F3"/>
   <text x="920" y="576" text-anchor="end" class="count">1.4%</text>
   <circle cx="44" cy="642" r="4" fill="#9DE7CF"/>
   <text x="58" y="648" class="muted">Auto-updated every 6 hours · Public, non-fork repositories</text>
