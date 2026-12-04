@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="824" viewBox="0 0 420 824" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Most used languages</title>
-  <desc id="desc">TypeScript: 35.2%; JavaScript: 21.9%; C#: 14.8%; CSS: 13.7%; HTML: 5.4%; Java: 4.5%; Python: 1.6%; C++: 1.6%; PowerShell: 1.4%. Ranked by share of code bytes across public, non-fork repositories. Refreshed every six hours.</desc>
+  <desc id="desc">TypeScript: 35.0%; JavaScript: 22.4%; C#: 14.7%; CSS: 13.6%; HTML: 5.4%; Java: 4.5%; Python: 1.6%; C++: 1.6%; PowerShell: 1.4%. Ranked by share of code bytes across public, non-fork repositories. Refreshed every six hours.</desc>
   <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D15"/></linearGradient></defs>
   <style>
     text { font-family: 'Segoe UI', Arial, sans-serif; }
@@ -15,39 +15,39 @@
   <text x="24" y="77" class="muted">Share of code by bytes</text>
   <text x="24" y="145" class="label"><tspan x="24" dy="0">TypeScript</tspan></text>
   <rect x="24" y="159" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="159" width="130.978" height="12" rx="6.000" fill="#58A6FF"/>
-  <text x="396" y="145" text-anchor="end" class="count">35.2%</text>
+  <rect class="bar" x="24" y="159" width="130.142" height="12" rx="6.000" fill="#58A6FF"/>
+  <text x="396" y="145" text-anchor="end" class="count">35.0%</text>
   <text x="24" y="212" class="label"><tspan x="24" dy="0">JavaScript</tspan></text>
   <rect x="24" y="226" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="226" width="81.499" height="12" rx="6.000" fill="#F1E05A"/>
-  <text x="396" y="212" text-anchor="end" class="count">21.9%</text>
+  <rect class="bar" x="24" y="226" width="83.353" height="12" rx="6.000" fill="#F1E05A"/>
+  <text x="396" y="212" text-anchor="end" class="count">22.4%</text>
   <text x="24" y="279" class="label"><tspan x="24" dy="0">C#</tspan></text>
   <rect x="24" y="293" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="293" width="55.079" height="12" rx="6.000" fill="#72D57C"/>
-  <text x="396" y="279" text-anchor="end" class="count">14.8%</text>
+  <rect class="bar" x="24" y="293" width="54.728" height="12" rx="6.000" fill="#72D57C"/>
+  <text x="396" y="279" text-anchor="end" class="count">14.7%</text>
   <text x="24" y="346" class="label"><tspan x="24" dy="0">CSS</tspan></text>
   <rect x="24" y="360" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="360" width="50.826" height="12" rx="6.000" fill="#B397ED"/>
-  <text x="396" y="346" text-anchor="end" class="count">13.7%</text>
+  <rect class="bar" x="24" y="360" width="50.501" height="12" rx="6.000" fill="#B397ED"/>
+  <text x="396" y="346" text-anchor="end" class="count">13.6%</text>
   <text x="24" y="413" class="label"><tspan x="24" dy="0">HTML</tspan></text>
   <rect x="24" y="427" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="427" width="20.038" height="12" rx="6.000" fill="#F29B7F"/>
+  <rect class="bar" x="24" y="427" width="19.910" height="12" rx="6.000" fill="#F29B7F"/>
   <text x="396" y="413" text-anchor="end" class="count">5.4%</text>
   <text x="24" y="480" class="label"><tspan x="24" dy="0">Java</tspan></text>
   <rect x="24" y="494" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="494" width="16.705" height="12" rx="6.000" fill="#E6A16B"/>
+  <rect class="bar" x="24" y="494" width="16.599" height="12" rx="6.000" fill="#E6A16B"/>
   <text x="396" y="480" text-anchor="end" class="count">4.5%</text>
   <text x="24" y="547" class="label"><tspan x="24" dy="0">Python</tspan></text>
   <rect x="24" y="561" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="561" width="5.944" height="12" rx="2.972" fill="#75B7E5"/>
+  <rect class="bar" x="24" y="561" width="5.906" height="12" rx="2.953" fill="#75B7E5"/>
   <text x="396" y="547" text-anchor="end" class="count">1.6%</text>
   <text x="24" y="614" class="label"><tspan x="24" dy="0">C++</tspan></text>
   <rect x="24" y="628" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="628" width="5.834" height="12" rx="2.917" fill="#EF85B5"/>
+  <rect class="bar" x="24" y="628" width="5.797" height="12" rx="2.899" fill="#EF85B5"/>
   <text x="396" y="614" text-anchor="end" class="count">1.6%</text>
   <text x="24" y="681" class="label"><tspan x="24" dy="0">PowerShell</tspan></text>
   <rect x="24" y="695" width="372" height="12" rx="6" fill="#1C2C3E"/>
-  <rect class="bar" x="24" y="695" width="5.097" height="12" rx="2.549" fill="#7FC6F3"/>
+  <rect class="bar" x="24" y="695" width="5.065" height="12" rx="2.532" fill="#7FC6F3"/>
   <text x="396" y="681" text-anchor="end" class="count">1.4%</text>
   <circle cx="28" cy="762" r="4" fill="#9DE7CF"/>
   <text x="42" y="768" class="muted">Auto-updated every 6 hours</text>
