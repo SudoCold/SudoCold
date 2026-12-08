@@ -72,7 +72,7 @@ An offline Windows glossary for finance, business, and MBA terminology.
 <details>
 <summary>All language percentages</summary>
 
-TypeScript: 31.2%, JavaScript: 27.7%, CSS: 15.0%, C#: 13.1%, HTML: 4.9%, Java: 4.0%, Python: 1.4%, C++: 1.4%, PowerShell: 1.2%
+JavaScript: 32.7%, TypeScript: 28.7%, CSS: 14.8%, C#: 12.1%, HTML: 4.5%, Java: 3.7%, Python: 1.3%, C++: 1.3%, PowerShell: 1.1%
 
 </details>
 <!-- languages:end -->
